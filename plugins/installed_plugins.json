@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "plugins": {
+    "telegram@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/qc1ph3r/.claude/plugins/cache/claude-plugins-official/telegram/0.0.4",
+        "version": "0.0.4",
+        "installedAt": "2026-03-20T09:45:39.134Z",
+        "lastUpdated": "2026-03-24T14:27:35.093Z",
+        "gitCommitSha": "b664e152af5742dd11b6a6e5d7a65848a8c5a261"
+      }
+    ],
+    "skill-creator@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/qc1ph3r/.claude/plugins/cache/claude-plugins-official/skill-creator/79caa0d824ac",
+        "version": "79caa0d824ac",
+        "installedAt": "2026-03-24T15:32:45.658Z",
+        "lastUpdated": "2026-03-24T15:32:45.658Z",
+        "gitCommitSha": "79caa0d824acb760fd9c023acb39c6c7da5ee7fc"
+      }
+    ],
+    "claude-md-management@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/qc1ph3r/.claude/plugins/cache/claude-plugins-official/claude-md-management/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-24T15:35:36.142Z",
+        "lastUpdated": "2026-03-24T15:35:36.142Z",
+        "gitCommitSha": "79caa0d824acb760fd9c023acb39c6c7da5ee7fc"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/qc1ph3r/.claude/plugins/cache/claude-plugins-official/playwright/79caa0d824ac",
+        "version": "79caa0d824ac",
+        "installedAt": "2026-03-24T15:36:23.510Z",
+        "lastUpdated": "2026-03-24T15:36:23.510Z",
+        "gitCommitSha": "79caa0d824acb760fd9c023acb39c6c7da5ee7fc"
+      }
+    ],
+    "code-simplifier@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/qc1ph3r/.claude/plugins/cache/claude-plugins-official/code-simplifier/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-24T15:36:29.143Z",
+        "lastUpdated": "2026-03-24T15:36:29.143Z",
+        "gitCommitSha": "79caa0d824acb760fd9c023acb39c6c7da5ee7fc"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/qc1ph3r/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.5",
+        "version": "5.0.5",
+        "installedAt": "2026-03-24T15:36:38.331Z",
+        "lastUpdated": "2026-03-24T15:36:38.331Z",
+        "gitCommitSha": "8ea39819eed74fe2a0338e71789f06b30e953041"
+      }
+    ]
+  }
+}
